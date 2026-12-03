@@ -8,7 +8,7 @@ I build GCP identity and just-in-time access that removes standing admin, and tu
 
 🎯 What I do
 - **GCP Identity & JIT Access** — just-in-time elevation, no standing admin
-- **Vulnerability Management** — Tenable/Nessus, prioritized by CVSS, CISA KEV, EPSS, Tenable VPR
+- **Vulnerability Management** — Tenable/Nessus, prioritized by CVSS, CISA KEV, EPSS
 - **Policy-as-Code** — OPA/Rego enforcement on Terraform plans
 - **Architecture Decision Records** — every project decision written down
 
