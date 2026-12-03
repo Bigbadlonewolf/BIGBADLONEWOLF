@@ -16,6 +16,7 @@ I build GCP identity and just-in-time access that removes standing admin, and tu
 
 | Project | What it does |
 |---|---|
+| [vuln-mgmt-lab](https://github.com/Bigbadlonewolf/vuln-mgmt-lab) | Vulnerability program in a home lab: scanned with Nessus, OpenVAS and Qualys, prioritized by CISA KEV and EPSS. 10 of 10 urgent fixes on time (MTTR 1.6 days), each proved by re-scan. Credentialed scans of three servers done; Windows patching next |
 | [BankVault](https://github.com/Bigbadlonewolf/bankvault) | Just-in-time access to credit-report data (mock bank); GCP PAM, OIDC MFA-freshness checks, append-only audit ledger; 43 Terraform-managed resources |
 | [SecureVault](https://github.com/Bigbadlonewolf/SecureVault) | Auto-remediated a simulated open-firewall finding end to end in a live GCP project — detect, disable, log, alert |
 | [COMPLIANCE_AS_CODE](https://github.com/Bigbadlonewolf/COMPLIANCE_AS_CODE) | Checks Terraform plans against selected PCI DSS v4.0, SOC 2 and NIST 800-53 controls with OPA/Rego — 163 tests passing |
